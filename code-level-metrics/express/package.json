@@ -14,5 +14,8 @@
   },
   "devDependencies": {
     "@newrelic/eslint-config": "^0.2.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1"
   }
 }
